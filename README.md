@@ -1,4 +1,4 @@
-# SDET Automation Framework (Python)
+# Hybrid API + UI Test Framework (Python)
 
 A test automation framework covering **Web UI** (Playwright) and **API** (requests) testing, built on pytest. It runs against two public demo systems, so it works out of the box with zero setup:
 
